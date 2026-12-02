@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>guess my nymber</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="game" id="numberGame">
+      <h1>GAME : GUESS MY NUMBER</h1>
+
+      <button class="rules" id="rules">Rule Of Game</button>
+
+      <div class="hidediv" id="hideDiv">
+        <h3 class="title">guess my number</h3>
+        <ol class="list-of-rules">
+          <li class="rules1">Guess The Number 1 to 20</li>
+          <li class="rules2">You have Four suggestion</li>
+          <li class="rules3">First Enter Number In Green Box</li>
+          <li class="rules4">Check Your Number</li>
+          <li class="rules5">
+            If You suggest right you won else again sugesst
+          </li>
+          <li class="rules6">
+            If you sugesst four time wrong you lose the game
+          </li>
+          <li class="rules7">
+            If you want to play again then click on play again button
+          </li>
+        </ol>
+      </div>
+<div class="playing">
+      <h3>Guess The Number 1 to 20</h3>
+      <h2 class="mark">?</h2>
+
+      <p id="result"></p>
+      <div class="input-div">
+        <label for="sugestnumber">Enter your number : </label>
+        <input
+          type="number"
+          name="sugestnumber"
+          min="1"
+          max="20"
+          id="sugestnumber"
+          placeholder="Enter Number"
+        />
+      </div>
+
+      <button class="check">check</button>
+
+      <p class="where" id="whereI"></p>
+
+      <p class="score" id="scores">Score :</p>
+
+      <p id="try"></p>
+      <button class="playagain">Play Again</button>
+      </div>
+    </section>
+
+    <script src="game.js"></script>
+  </body>
+</html>
